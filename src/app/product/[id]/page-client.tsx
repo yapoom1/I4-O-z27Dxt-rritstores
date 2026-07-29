@@ -98,12 +98,12 @@ export default function ProductClient({ params }: ProductClientProps) {
 
       {/* Breadcrumb */}
       <div className={`py-3 border-b ${isDark ? "bg-slate-900/50 border-slate-800" : "bg-slate-100/60 border-slate-100"}`}>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-1.5 text-xs font-semibold">
-          <Link href="/" className={`hover:text-[#0057FF] transition-colors ${subtext}`}>Home</Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <Link href={`/category/${product.category}`} className={`hover:text-[#0057FF] transition-colors capitalize ${subtext}`}>{product.category}</Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <span className={`truncate font-bold ${text}`}>{product.name}</span>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-1.5 text-xs font-semibold overflow-x-auto scrollbar-hide whitespace-nowrap">
+          <Link href="/" className={`shrink-0 hover:text-[#0057FF] transition-colors ${subtext}`}>Home</Link>
+          <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+          <Link href={`/category/${product.category}`} className={`shrink-0 hover:text-[#0057FF] transition-colors capitalize ${subtext}`}>{product.category}</Link>
+          <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+          <span className={`truncate font-bold shrink-0 max-w-[200px] ${text}`}>{product.name}</span>
         </div>
       </div>
 
@@ -180,8 +180,8 @@ export default function ProductClient({ params }: ProductClientProps) {
               <div>
                 <span className={`text-[10px] font-bold uppercase tracking-wider block mb-1 ${subtext}`}>Purchase Price</span>
                 <div className="flex items-baseline gap-2.5">
-                  <span className={`text-2xl sm:text-3xl font-black ${text}`}>${product.price}</span>
-                  {product.originalPrice && <span className="text-sm text-slate-400 line-through">${product.originalPrice}</span>}
+                  <span className={`text-2xl sm:text-3xl font-black ${text}`}>₹{product.price}</span>
+                  {product.originalPrice && <span className="text-sm text-slate-400 line-through">₹{product.originalPrice}</span>}
                 </div>
               </div>
               {product.originalPrice && (

@@ -59,7 +59,7 @@ export const Footer = React.memo(() => {
         {/* Trust badges */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 pb-12 border-b border-slate-800 text-slate-200">
           {[
-            { Icon: Truck, title: "Free Express Shipping", desc: "On orders over $150. Fast delivery, secure dispatch." },
+            { Icon: Truck, title: "Free Express Shipping", desc: "On orders over ₹150. Fast delivery, secure dispatch." },
             { Icon: RefreshCw, title: "Easy 30-Day Returns", desc: "No questions asked return portal and prepaid label." },
             { Icon: Shield, title: "2-Year Full Warranty", desc: "Certified quality assurance on every single item." },
             { Icon: CreditCard, title: "100% Secure Checkout", desc: "SSL encryption and certified payment processors." },

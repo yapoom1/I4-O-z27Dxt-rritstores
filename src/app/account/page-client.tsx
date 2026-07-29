@@ -912,7 +912,7 @@ export default function AccountClient() {
                                   <p className={`font-semibold truncate ${text}`}>{item.product?.title}</p>
                                   <p className={`text-[10px] ${subtext}`}>Qty: {item.quantity} &bull; Unit: ${item.unitPrice}</p>
                                 </div>
-                                <span className={`font-bold ${text}`}>${item.subtotal.toFixed(2)}</span>
+                                <span className={`font-bold ${text}`}>₹{item.subtotal.toFixed(2)}</span>
                               </div>
                             ))}
                           </div>

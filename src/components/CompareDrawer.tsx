@@ -132,7 +132,7 @@ export const CompareDrawer: React.FC = () => {
                       </button>
                       <Image src={p.image} alt={p.name} width={80} height={80} className="w-20 h-20 object-contain mx-auto mb-3" />
                       <h3 className="text-xs font-bold text-white leading-snug mb-1">{p.name}</h3>
-                      <p className="text-lg font-black text-[#2563EB]">${p.price}</p>
+                      <p className="text-lg font-black text-[#2563EB]">₹{p.price}</p>
                       <Link
                         href={`/product/${p.id}`}
                         className="mt-2 block text-[10px] font-bold text-[#94A3B8] hover:text-white transition-colors"

@@ -73,7 +73,7 @@ export const SlideOutCart: React.FC = () => {
                     </span>
                   ) : (
                     <span className={`text-xs font-semibold ${subtext}`}>
-                      Spend <strong className="text-[#0057FF]">${remaining.toFixed(2)}</strong> more for <strong className="text-[#D4AF37]">FREE SHIPPING</strong>
+                      Spend <strong className="text-[#0057FF]">₹{remaining.toFixed(2)}</strong> more for <strong className="text-[#D4AF37]">FREE SHIPPING</strong>
                     </span>
                   )}
                   <span className={`text-xs font-bold ${subtext}`}>{Math.round(shippingPct)}%</span>
@@ -143,7 +143,7 @@ export const SlideOutCart: React.FC = () => {
                           </button>
                         </div>
                         <div className="flex items-center gap-3">
-                          <span className={`text-sm font-extrabold ${text}`}>${(item.product.price * item.quantity).toFixed(2)}</span>
+                          <span className={`text-sm font-extrabold ${text}`}>₹{(item.product.price * item.quantity).toFixed(2)}</span>
                           <button onClick={() => removeFromCart(item.product.id, { selectedColor: item.selectedColor, selectedStorage: item.selectedStorage || "", selectedSwitches: item.selectedSwitches || "", selectedRamSsl: item.selectedRamSsl || "" })} className="text-slate-400 hover:text-red-500 transition-colors p-1 relative after:absolute after:inset-[-12px] after:content-['']" aria-label="Remove item from cart">
                             <Trash2 className="w-4 h-4" />
                           </button>
@@ -177,7 +177,7 @@ export const SlideOutCart: React.FC = () => {
                 {/* Totals */}
                 <div className="space-y-2 mb-5">
                   <div className={`flex justify-between text-sm font-medium ${subtext}`}>
-                    <span>Subtotal</span><span className={`font-bold ${text}`}>${cartTotal.toFixed(2)}</span>
+                    <span>Subtotal</span><span className={`font-bold ${text}`}>₹{cartTotal.toFixed(2)}</span>
                   </div>
                   {checkoutPromoCode && (
                     <div className="flex justify-between text-sm font-medium text-[#D4AF37]">
@@ -187,12 +187,12 @@ export const SlideOutCart: React.FC = () => {
                   <div className={`flex justify-between text-sm font-medium ${subtext}`}>
                     <span>Shipping</span>
                     <span className={shippingCost === 0 ? "text-[#D4AF37] font-bold" : `font-bold ${text}`}>
-                      {shippingCost === 0 ? "FREE" : `$${shippingCost.toFixed(2)}`}
+                      {shippingCost === 0 ? "FREE" : `₹${shippingCost.toFixed(2)}`}
                     </span>
                   </div>
                   <div className={`border-t pt-2.5 flex justify-between items-center ${border}`}>
                     <span className={`font-extrabold text-base ${text}`}>Total</span>
-                    <span className="font-black text-xl text-[#0057FF]">${finalTotal.toFixed(2)}</span>
+                    <span className="font-black text-xl text-[#0057FF]">₹{finalTotal.toFixed(2)}</span>
                   </div>
                 </div>
 

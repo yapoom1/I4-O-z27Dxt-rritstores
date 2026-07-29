@@ -83,8 +83,8 @@ export const QuickViewModal: React.FC = () => {
               </div>
 
               <div className="flex items-baseline gap-2.5 mt-4">
-                <span className={`text-2xl font-black ${text}`}>${product.price}</span>
-                {product.originalPrice && <span className="text-sm font-semibold text-slate-400 line-through">${product.originalPrice}</span>}
+                <span className={`text-2xl font-black ${text}`}>₹{product.price}</span>
+                {product.originalPrice && <span className="text-sm font-semibold text-slate-400 line-through">₹{product.originalPrice}</span>}
                 {product.originalPrice && (
                   <span className="text-xs font-bold text-[#D4AF37] bg-amber-50 px-2 py-0.5 rounded-md">Save ${product.originalPrice - product.price}</span>
                 )}

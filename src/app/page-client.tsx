@@ -65,8 +65,8 @@ export default function HomeClient() {
         title: "Revolutionize Your Audio Experience",
         subtitle: "SOUNDPULSE PRO ANC",
         description: soundpulse?.description || "Experience premium hybrid active noise-canceling audio with 45-hour battery life. Engineered for extreme acoustic clarity.",
-        price: `$${soundpulse?.price || 299}`,
-        originalPrice: soundpulse?.originalPrice ? `$${soundpulse.originalPrice}` : "$349",
+        price: `₹${soundpulse?.price || 299}`,
+        originalPrice: soundpulse?.originalPrice ? `₹${soundpulse.originalPrice}` : "₹349",
         image: soundpulse?.image || "/images/headphones-1.webp",
         bgFrom: "#0057FF",
         bgTo: "#001F7A",
@@ -77,8 +77,8 @@ export default function HomeClient() {
         title: "Uncompromising Power. Unmatched Elegance.",
         subtitle: "VELO PHONE 12 PRO",
         description: velo?.description || "Flagship performance with an advanced neural camera system and ultra-vivid 120Hz Super Retina display.",
-        price: `$${velo?.price || 999}`,
-        originalPrice: velo?.originalPrice ? `$${velo.originalPrice}` : "$1099",
+        price: `₹${velo?.price || 999}`,
+        originalPrice: velo?.originalPrice ? `₹${velo.originalPrice}` : "₹1099",
         image: velo?.image || "/images/phone-1.webp",
         bgFrom: "#1a1a2e",
         bgTo: "#0f0f23",
@@ -89,8 +89,8 @@ export default function HomeClient() {
         title: "Smart Health & Fitness. Redefined.",
         subtitle: "AURAWATCH SERIES 5",
         description: aurawatch?.description || "Curved AMOLED display, continuous blood oxygen monitoring, and 7-day standby battery life.",
-        price: `$${aurawatch?.price || 199}`,
-        originalPrice: aurawatch?.originalPrice ? `$${aurawatch.originalPrice}` : "$249",
+        price: `₹${aurawatch?.price || 199}`,
+        originalPrice: aurawatch?.originalPrice ? `₹${aurawatch.originalPrice}` : "₹249",
         image: aurawatch?.image || "/images/watch-1.webp",
         bgFrom: "#0d1f3c",
         bgTo: "#0057FF",
@@ -278,8 +278,8 @@ export default function HomeClient() {
                           </div>
                           <h4 className="font-bold text-xs truncate group-hover:text-[#D4AF37] transition-colors leading-tight">{prod.name}</h4>
                           <div className="flex items-baseline gap-2 mt-1.5">
-                            <span className="text-sm font-black">${prod.price}</span>
-                            <span className="text-xs text-slate-400 line-through">${prod.originalPrice}</span>
+                            <span className="text-sm font-black">₹{prod.price}</span>
+                            <span className="text-xs text-slate-400 line-through">₹{prod.originalPrice}</span>
                           </div>
                         </div>
                         <div className="mt-2.5">
@@ -351,7 +351,7 @@ export default function HomeClient() {
               <Link href="/category/audio" className="bg-white text-[#0057FF] font-extrabold px-6 py-2.5 rounded-xl text-xs flex items-center gap-1.5 hover:scale-105 transition-transform shadow">
                 Shop Headphones <ArrowRight className="w-3.5 h-3.5" />
               </Link>
-              <span className="text-xs font-semibold text-blue-200">From $299</span>
+              <span className="text-xs font-semibold text-blue-200">From ₹299</span>
             </div>
           </div>
 
@@ -366,7 +366,7 @@ export default function HomeClient() {
               <Link href="/category/wearables" className="bg-slate-900 text-white font-extrabold px-6 py-2.5 rounded-xl text-xs flex items-center gap-1.5 hover:scale-105 transition-transform shadow">
                 Shop Wearables <ArrowRight className="w-3.5 h-3.5" />
               </Link>
-              <span className="text-xs font-bold text-slate-700/70">From $199</span>
+              <span className="text-xs font-bold text-slate-700/70">From ₹199</span>
             </div>
           </div>
         </section>

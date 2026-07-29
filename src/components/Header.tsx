@@ -28,7 +28,7 @@ export const Header: React.FC = () => {
 
   const announcements = [
     { text: "⚡ FLASH SALE: USE CODE 'ELECTRO25' FOR 25% OFF!", icon: Percent, animate: false },
-    { text: "FREE SHIPPING ON ORDERS OVER $150!", icon: Truck, animate: true },
+    { text: "FREE SHIPPING ON ORDERS OVER ₹150!", icon: Truck, animate: true },
     { text: "2-YEAR WARRANTY & FREE 30-DAY RETURNS", icon: ShieldCheck, animate: false },
   ];
 
@@ -169,8 +169,8 @@ export const Header: React.FC = () => {
                           <p className={`text-xs capitalize ${isDark ? "text-slate-400" : "text-slate-600"}`}>{prod.category}</p>
                         </div>
                         <div className="text-right shrink-0">
-                          <span className="text-sm font-bold text-[#0057FF]">${prod.price}</span>
-                          {prod.originalPrice && <p className="text-xs text-slate-400 line-through">${prod.originalPrice}</p>}
+                          <span className="text-sm font-bold text-[#0057FF]">₹{prod.price}</span>
+                          {prod.originalPrice && <p className="text-xs text-slate-400 line-through">₹{prod.originalPrice}</p>}
                         </div>
                       </div>
                     ))}
@@ -294,7 +294,7 @@ export const Header: React.FC = () => {
                                 <Image src={fp.image} alt={fp.name} width={150} height={96} loading="lazy" decoding="async" sizes="150px" className={`w-full h-24 object-contain mb-3 rounded-lg ${isDark ? "bg-slate-800" : "bg-slate-50"}`} />
                                 <h4 className={`text-xs font-bold truncate ${isDark ? "text-white" : "text-slate-900"}`}>{fp.name}</h4>
                                 <div className="flex items-center gap-1.5 mt-1.5">
-                                  <span className="text-xs font-bold text-[#0057FF]">${fp.price}</span>
+                                  <span className="text-xs font-bold text-[#0057FF]">₹{fp.price}</span>
                                   {fp.tag && <span className="text-[10px] font-bold text-[#D4AF37] bg-amber-50 px-1.5 py-0.5 rounded">{fp.tag}</span>}
                                 </div>
                               </div>

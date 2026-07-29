@@ -521,7 +521,7 @@ export default function CheckoutClient() {
               {[
                 { label: "Order Reference", value: `#${createdOrder.id.slice(0, 8).toUpperCase()}`, cls: `font-bold ${text}` },
                 { label: "Estimated Delivery", value: "Standard Express Shipping", cls: "font-bold text-[#0057FF]" },
-                { label: createdOrder.paymentStatus === 'PAID' ? "Paid Amount" : "Amount to be Paid", value: `$${createdOrder.grandTotal.toFixed(2)}`, cls: `font-black ${text}`, border: true },
+                { label: createdOrder.paymentStatus === 'PAID' ? "Paid Amount" : "Amount to be Paid", value: `₹${createdOrder.grandTotal.toFixed(2)}`, cls: `font-black ${text}`, border: true },
               ].map(({ label, value, cls, border }) => (
                 <div key={label} className={`flex justify-between ${border ? `border-t pt-2.5 mt-2.5 ${isDark ? "border-slate-700" : "border-slate-100"}` : ""}`}>
                   <span className={subtext}>{label}:</span>
@@ -752,7 +752,7 @@ export default function CheckoutClient() {
                             <p className={`text-xs ${subtext}`}>Estimated Delivery: {opt.estimatedDays} days</p>
                           </div>
                         </div>
-                        <span className={`text-sm font-extrabold ${text}`}>${opt.deliveryFee.toFixed(2)}</span>
+                        <span className={`text-sm font-extrabold ${text}`}>₹{opt.deliveryFee.toFixed(2)}</span>
                       </div>
                     ))}
                   </div>
@@ -927,7 +927,7 @@ export default function CheckoutClient() {
                         <h4 className={`font-bold truncate leading-snug ${text}`}>{item.product.name}</h4>
                         <p className={`text-[10px] font-semibold mt-0.5 ${subtext}`}>Qty: {item.quantity} | {item.selectedColor}</p>
                       </div>
-                      <span className={`font-extrabold shrink-0 ${text}`}>${(item.product.price * item.quantity).toFixed(2)}</span>
+                      <span className={`font-extrabold shrink-0 ${text}`}>₹{(item.product.price * item.quantity).toFixed(2)}</span>
                     </div>
                   ))}
                 </div>
@@ -935,7 +935,7 @@ export default function CheckoutClient() {
                 <div className={`border-t pt-4 space-y-2.5 text-xs font-semibold ${isDark ? "border-slate-700 text-slate-400" : "border-slate-100 text-slate-500"}`}>
                   <div className="flex justify-between">
                     <span>Subtotal</span>
-                    <span className={`font-bold ${text}`}>${cartTotal.toFixed(2)}</span>
+                    <span className={`font-bold ${text}`}>₹{cartTotal.toFixed(2)}</span>
                   </div>
                   
                   {billSummary?.discountApplied > 0 && (
@@ -948,18 +948,18 @@ export default function CheckoutClient() {
                   <div className="flex justify-between">
                     <span>Shipping</span>
                     <span className={deliveryQuoteCost === 0 ? "text-[#D4AF37] font-bold" : `font-bold ${text}`}>
-                      {deliveryQuoteCost === 0 ? "FREE" : `$${deliveryQuoteCost.toFixed(2)}`}
+                      {deliveryQuoteCost === 0 ? "FREE" : `₹${deliveryQuoteCost.toFixed(2)}`}
                     </span>
                   </div>
 
                   <div className="flex justify-between">
                     <span>Tax (5%)</span>
-                    <span className={`font-bold ${text}`}>${taxCost.toFixed(2)}</span>
+                    <span className={`font-bold ${text}`}>₹{taxCost.toFixed(2)}</span>
                   </div>
                   
                   <div className={`border-t pt-3 mt-3 flex justify-between items-center text-sm ${isDark ? "border-slate-700" : "border-slate-100"}`}>
                     <span className={`font-black ${text}`}>Total</span>
-                    <span className="font-black text-lg text-[#0057FF]">${finalTotal.toFixed(2)}</span>
+                    <span className="font-black text-lg text-[#0057FF]">₹{finalTotal.toFixed(2)}</span>
                   </div>
                 </div>
 

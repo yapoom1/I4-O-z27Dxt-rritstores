@@ -174,8 +174,8 @@ export const ProductCard = React.memo<ProductCardProps>(({ product, priority = f
       {/* Price + Add */}
       <div className={`mt-2 pt-3 border-t flex items-center justify-between ${isDark ? "border-slate-700/50" : "border-slate-50"}`}>
         <div>
-          <span className={`text-base font-extrabold ${isDark ? "text-white" : "text-slate-900"}`}>${product.price}</span>
-          {product.originalPrice && <span className="text-xs text-slate-400 line-through ml-1">${product.originalPrice}</span>}
+          <span className={`text-base font-extrabold ${isDark ? "text-white" : "text-slate-900"}`}>₹{product.price}</span>
+          {product.originalPrice && <span className="text-xs text-slate-400 line-through ml-1">₹{product.originalPrice}</span>}
         </div>
         <button
           onClick={handleAddToCart}
