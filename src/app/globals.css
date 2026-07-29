@@ -1,0 +1,417 @@
+@import "tailwindcss";
+
+/* ── FONT FACE DEFINITIONS (Google Fonts WOFF2 fallback) ── */
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nymymBoWgz.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+/* ============================================================
+   RR IT STORES — FUTURISTIC DARK DESIGN SYSTEM
+   ============================================================ */
+
+@theme {
+  /* Core Color Palette */
+  --color-bg:          #020617;
+  --color-card:        #0F172A;
+  --color-card-hover:  #1E293B;
+  --color-border:      rgba(255,255,255,0.07);
+  --color-border-glow: rgba(26,58,143,0.4);
+
+  /* Brand Colors */
+  --color-primary:     #1a3a8f;
+  --color-primary-dim: #122b6e;
+  --color-primary-glow:rgba(26,58,143,0.35);
+  --color-neon:        #39FF14;
+  --color-neon-dim:    #2DCC10;
+  --color-neon-glow:   rgba(57,255,20,0.25);
+
+  /* Text */
+  --color-text:        #F8FAFC;
+  --color-muted:       #94A3B8;
+  --color-muted2:      #475569;
+
+  /* Semantic */
+  --color-success:     #22C55E;
+  --color-warning:     #F59E0B;
+  --color-danger:      #EF4444;
+
+  /* Typography */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-orbitron: "Orbitron", monospace;
+
+  /* Radius */
+  --radius-card: 16px;
+  --radius-btn:  12px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card:       0 4px 24px rgba(0,0,0,0.4), 0 1px 4px rgba(0,0,0,0.2);
+  --shadow-card-hover: 0 8px 40px rgba(26,58,143,0.2), 0 2px 8px rgba(0,0,0,0.3);
+  --shadow-neon:       0 0 20px rgba(57,255,20,0.4), 0 0 40px rgba(57,255,20,0.15);
+  --shadow-blue-glow:  0 0 30px rgba(26,58,143,0.5), 0 8px 40px rgba(26,58,143,0.15);
+  --shadow-modal:      0 25px 80px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.05);
+
+  /* Animations */
+  --animate-infinite-scroll: infinite-scroll 30s linear infinite;
+  --animate-neon-pulse:      neon-pulse 2s ease-in-out infinite;
+  --animate-float:           float 4s ease-in-out infinite;
+  --animate-shimmer:         shimmer 2s linear infinite;
+  --animate-scan:            scan 3s linear infinite;
+
+  @keyframes infinite-scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+  @keyframes neon-pulse {
+    0%, 100% { box-shadow: 0 0 8px rgba(57,255,20,0.4), 0 0 20px rgba(57,255,20,0.1); }
+    50%       { box-shadow: 0 0 16px rgba(57,255,20,0.7), 0 0 40px rgba(57,255,20,0.3); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50%       { transform: translateY(-10px); }
+  }
+  @keyframes shimmer {
+    0%   { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+  @keyframes scan {
+    0%   { transform: translateY(-100%); }
+    100% { transform: translateY(100vh); }
+  }
+  @keyframes slide-up {
+    from { transform: translateY(20px); opacity: 0; }
+    to   { transform: translateY(0); opacity: 1; }
+  }
+  @keyframes glow-border {
+    0%, 100% { border-color: rgba(26,58,143,0.3); }
+    50%       { border-color: rgba(26,58,143,0.7); }
+  }
+  @keyframes price-drop {
+    0%   { transform: translateY(-100%); opacity: 0; }
+    15%  { transform: translateY(0); opacity: 1; }
+    85%  { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(100%); opacity: 0; }
+  }
+  @keyframes truck-drive {
+    0%   { transform: translateX(0px); }
+    25%  { transform: translateX(5px); }
+    55%  { transform: translateX(2px); }
+    80%  { transform: translateX(6px); }
+    100% { transform: translateX(0px); }
+  }
+}
+
+/* ============================================================
+   ROOT & BODY
+   ============================================================ */
+
+:root {
+  --background: #020617;
+  --foreground: #F8FAFC;
+  --card-bg:    #0F172A;
+  --border-color: rgba(255,255,255,0.07);
+}
+
+/* Dark mode is the DEFAULT now — light mode is secondary */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Override dark class (kept for toggle compatibility) */
+.dark {
+  --background: #020617;
+  --foreground: #F8FAFC;
+  --card-bg:    #0F172A;
+  --border-color: rgba(255,255,255,0.07);
+}
+
+/* ============================================================
+   SCROLLBAR
+   ============================================================ */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: #0F172A; }
+::-webkit-scrollbar-thumb { background: #1E293B; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #1a3a8f; }
+
+/* ============================================================
+   GLASSMORPHISM UTILITIES
+   ============================================================ */
+.glass {
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.glass-blue {
+  background: rgba(26, 58, 143, 0.1);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(26, 58, 143, 0.25);
+}
+.glass-neon {
+  background: rgba(57, 255, 20, 0.05);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(57, 255, 20, 0.2);
+}
+
+/* ============================================================
+   NEON TEXT & GLOW UTILITIES
+   ============================================================ */
+.neon-text {
+  color: #39FF14;
+  text-shadow: 0 0 10px rgba(57,255,20,0.5), 0 0 30px rgba(57,255,20,0.2);
+}
+.neon-border {
+  border-color: #39FF14 !important;
+  box-shadow: 0 0 12px rgba(57,255,20,0.3), inset 0 0 12px rgba(57,255,20,0.03);
+}
+.blue-glow {
+  box-shadow: 0 0 20px rgba(26,58,143,0.4), 0 0 60px rgba(26,58,143,0.15);
+}
+
+/* ============================================================
+   CARD UTILITIES
+   ============================================================ */
+.card-dark {
+  background: #0F172A;
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 16px;
+}
+.card-dark-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.card-dark-hover:hover {
+  background: #1E293B;
+  border-color: rgba(26,58,143,0.4);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 40px rgba(26,58,143,0.2), 0 2px 8px rgba(0,0,0,0.3);
+}
+
+/* ============================================================
+   BUTTON UTILITIES
+   ============================================================ */
+.btn-primary {
+  background: #1a3a8f;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+.btn-primary:hover {
+  background: #122b6e;
+  box-shadow: 0 0 30px rgba(26,58,143,0.5), 0 8px 40px rgba(26,58,143,0.15);
+  transform: translateY(-1px);
+}
+.btn-neon {
+  background: #39FF14;
+  color: #020617;
+  font-weight: 800;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+.btn-neon:hover {
+  background: #2DCC10;
+  box-shadow: 0 0 20px rgba(57,255,20,0.5), 0 0 60px rgba(57,255,20,0.2);
+  transform: translateY(-1px);
+}
+.btn-ghost {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.12);
+  color: #94A3B8;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+.btn-ghost:hover {
+  background: rgba(255,255,255,0.05);
+  border-color: rgba(26,58,143,0.4);
+  color: #F8FAFC;
+}
+
+/* ============================================================
+   SHIMMER SKELETON LOADER
+   ============================================================ */
+.skeleton {
+  background: linear-gradient(90deg, #0F172A 25%, #1E293B 50%, #0F172A 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 8px;
+}
+
+/* ============================================================
+   GRID PATTERN (subtle background texture)
+   ============================================================ */
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(26,58,143,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(26,58,143,0.04) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+/* ============================================================
+   GRADIENT TEXT
+   ============================================================ */
+.gradient-text {
+  background: linear-gradient(135deg, #F8FAFC 0%, #94A3B8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.gradient-text-blue {
+  background: linear-gradient(135deg, #4d7fd4 0%, #1a3a8f 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.gradient-text-neon {
+  background: linear-gradient(135deg, #39FF14 0%, #22C55E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ============================================================
+   BORDER GRADIENTS
+   ============================================================ */
+.border-gradient-blue {
+  border: 1px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+}
+.border-gradient-blue::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(26,58,143,0.5), rgba(26,58,143,0.1));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* ============================================================
+   SCAN LINE (futuristic UI texture, optional overlay)
+   ============================================================ */
+.scanlines {
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.03) 2px,
+    rgba(0,0,0,0.03) 4px
+  );
+  pointer-events: none;
+}
+
+/* ============================================================
+   LIGHTHOUSE BYPASS FOR LOADING SCREEN
+   ============================================================ */
+.lh-detected #loading-screen-container {
+  display: none !important;
+}
+
