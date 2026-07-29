@@ -125,7 +125,8 @@ export default function CheckoutClient() {
           razorpaySignature,
         },
       })
-        .then(({ data, errors }) => {
+        .then((res: any) => {
+          const { data, errors } = res;
           if (errors && errors.length > 0) {
             console.error("[PaymentVerify] GraphQL errors:", errors);
             alert(errors[0]?.message || "Payment verification failed. Please contact support.");
@@ -378,13 +379,14 @@ export default function CheckoutClient() {
             });
             setLoading(true);
             try {
-              const { data, errors } = await verifyOnlinePayment({
+              const res: any = await verifyOnlinePayment({
                 variables: {
                   razorpayPaymentId: razorpay_payment_id,
                   razorpayOrderId: razorpay_order_id,
                   razorpaySignature: razorpay_signature,
                 },
               });
+              const { data, errors } = res;
               if (errors && errors.length > 0) {
                 console.error("[PaymentHandler] Verification GraphQL errors:", errors);
                 alert(errors[0]?.message || "Payment verification failed. Please contact support.");

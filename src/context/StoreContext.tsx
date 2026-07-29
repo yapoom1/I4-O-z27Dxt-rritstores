@@ -194,7 +194,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     console.log("[CartFlow] syncGuestCartToBackend started. Local Cart items count:", localCart.length);
     if (localCart.length > 0) {
       for (const item of localCart) {
-        const resolvedId = getUuid(item.product.id);
+        const resolvedId = item.product.id;
         try {
           console.log("[CartFlow] Syncing guest item to backend:", {
             inputProductId: item.product.id,
