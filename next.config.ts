@@ -85,7 +85,7 @@ const nextConfig: NextConfig = {
           },
           {
             key: "Content-Security-Policy",
-            value: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://checkout.razorpay.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https: http://127.0.0.1:8000 http://localhost:8000 https://gubera-2-0-backend-fastapi-graphql.vercel.app; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' ws: http://127.0.0.1:8000 http://localhost:8000 https://gubera-2-0-backend-fastapi-graphql.vercel.app https://api.razorpay.com https://lumberjack.razorpay.com; frame-src https://api.razorpay.com https://checkout.razorpay.com; frame-ancestors 'none';",
+            value: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://checkout.razorpay.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https: http://127.0.0.1:8000 http://localhost:8000 https://gubera-2-0-backend-fastapi-graphql.vercel.app https://i4-o-z27-dxt.vercel.app; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' ws: http://127.0.0.1:8000 http://localhost:8000 https://gubera-2-0-backend-fastapi-graphql.vercel.app https://i4-o-z27-dxt.vercel.app https://api.razorpay.com https://lumberjack.razorpay.com; frame-src https://api.razorpay.com https://checkout.razorpay.com; frame-ancestors 'none';",
           },
         ],
       },

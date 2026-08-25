@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import http from "http";
+import https from "https";
 
 export async function POST(req: NextRequest) {
   return handleProxy(req);
@@ -62,7 +63,8 @@ async function handleProxy(req: NextRequest): Promise<NextResponse> {
       headers: headers,
     };
 
-    const proxyReq = http.request(options, (proxyRes) => {
+    const httpModule = url.protocol === "https:" ? https : http;
+    const proxyReq = httpModule.request(options, (proxyRes) => {
       let data = "";
       proxyRes.on("data", (chunk) => {
         data += chunk;
